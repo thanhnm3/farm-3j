@@ -1,0 +1,6 @@
+{
+  "name": "Khối Nông Trại",
+  "description": "Game nông trại 3D phong cách khối vuông Minecraft đầy đủ tính năng: trồng trọt, chăn nuôi, cây ăn quả, câu cá, máy cày, 4 mùa, xây dựng và nhiệm vụ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
